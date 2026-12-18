@@ -1,0 +1,161 @@
+{
+  "tiny": [
+    {
+      "repo": "PP-OCRv6_tiny_det_onnx",
+      "revision": "2ba1506c0380b8f0b03dd142459aac66d4421f6c",
+      "msRevision": "750411b8371743f219e6fd76c33372292f55f92f",
+      "path": "inference.onnx",
+      "name": "det.onnx",
+      "size": 1780590,
+      "sha256": "193bab7a04fca699a6c82e6abb5b81bdb28177f0abd4062552b04908dafb19f8"
+    },
+    {
+      "repo": "PP-OCRv6_tiny_det_onnx",
+      "revision": "2ba1506c0380b8f0b03dd142459aac66d4421f6c",
+      "msRevision": "750411b8371743f219e6fd76c33372292f55f92f",
+      "path": "inference.yml",
+      "name": "det.yml",
+      "size": 883,
+      "sha256": "3ac018be6f97499a08faa3bbdeb33640968d9307f6736d152902747a9f259593",
+      "gitBlob": "28dccd0baa8a939287aaa410cbacdbc94b2e0925"
+    },
+    {
+      "repo": "PP-OCRv6_tiny_rec_onnx",
+      "revision": "2612ab37152ae0a677521bae4e1e3d4fb4cf7c30",
+      "msRevision": "a0542d3d31b789512446abc4ddbdda0d48e764e8",
+      "path": "inference.onnx",
+      "name": "rec.onnx",
+      "size": 4462639,
+      "sha256": "9ef676d6ed3c88256a2d92c640c44f25b0c40947e111b14b8be8f594091563e6"
+    },
+    {
+      "repo": "PP-OCRv6_tiny_rec_onnx",
+      "revision": "2612ab37152ae0a677521bae4e1e3d4fb4cf7c30",
+      "msRevision": "a0542d3d31b789512446abc4ddbdda0d48e764e8",
+      "path": "inference.yml",
+      "name": "rec.yml",
+      "size": 55571,
+      "sha256": "66170210bad538e83fff3c4a3867e547d6bf20b50d64b20347c4b913f3034ea1",
+      "gitBlob": "85905320b166ff9fd95efbb69d1b0107f8ea3150"
+    }
+  ],
+  "small": [
+    {
+      "repo": "PP-OCRv6_small_det_onnx",
+      "revision": "28fe5895c24fd108c19eb3e8479f4ab385fbfc62",
+      "msRevision": "37b02eded8dbca659f8ee5d51f822ea1ebd9bcba",
+      "path": "inference.onnx",
+      "name": "det.onnx",
+      "size": 9880512,
+      "sha256": "d73e0058b7a8086bbd57f3d10b8bcd4ff95363f67e06e2762b5e814fe9c9410e"
+    },
+    {
+      "repo": "PP-OCRv6_small_det_onnx",
+      "revision": "28fe5895c24fd108c19eb3e8479f4ab385fbfc62",
+      "msRevision": "37b02eded8dbca659f8ee5d51f822ea1ebd9bcba",
+      "path": "inference.yml",
+      "name": "det.yml",
+      "size": 885,
+      "sha256": "193f435274bf9f0b5f71a929bbfbcf148282df7e633b34e7c373e8f44741b516",
+      "gitBlob": "9ce7e05c2621f968d47d4011c04c30cbd91be173"
+    },
+    {
+      "repo": "PP-OCRv6_small_rec_onnx",
+      "revision": "b8f84f0b80c529de40b4fbb3544b84fa7233a513",
+      "msRevision": "ba215b1cc49d9ed4459d161b96778e8643fe0c1f",
+      "path": "inference.onnx",
+      "name": "rec.onnx",
+      "size": 21159378,
+      "sha256": "5435fd747c9e0efe15a96d0b378d5bd157e9492ed8fd80edf08f30d02fa24634"
+    },
+    {
+      "repo": "PP-OCRv6_small_rec_onnx",
+      "revision": "b8f84f0b80c529de40b4fbb3544b84fa7233a513",
+      "msRevision": "ba215b1cc49d9ed4459d161b96778e8643fe0c1f",
+      "path": "inference.yml",
+      "name": "rec.yml",
+      "size": 150579,
+      "sha256": "ab078671bb49f06228eadccd34f1bb501e157f7a047095ffb943ba81512c77d1",
+      "gitBlob": "f1887595d177511e6af56fabd0baa25756d33bd8"
+    }
+  ],
+  "medium": [
+    {
+      "repo": "PP-OCRv6_medium_det_onnx",
+      "revision": "61323801669c338b7891481ec7bac61ce31b576a",
+      "msRevision": "8cb026ecab7a28b7f7e479dccd7f93ebe3ff47c1",
+      "path": "inference.onnx",
+      "name": "det.onnx",
+      "size": 62032837,
+      "sha256": "eb13b44b25bb36f89528b68720af8a61d9cf381176107f465db1757b65d086e1"
+    },
+    {
+      "repo": "PP-OCRv6_medium_det_onnx",
+      "revision": "61323801669c338b7891481ec7bac61ce31b576a",
+      "msRevision": "8cb026ecab7a28b7f7e479dccd7f93ebe3ff47c1",
+      "path": "inference.yml",
+      "name": "det.yml",
+      "size": 886,
+      "sha256": "7298d5ead546584af2504d03355f881ac7a7bc0eb1e282d3e159277c1d0af871",
+      "gitBlob": "1c5c05809877e4c7385f899019fff0ac9017ca80"
+    },
+    {
+      "repo": "PP-OCRv6_medium_rec_onnx",
+      "revision": "50c7eacafc52fa7bcf4194e8cd08e46f8558504b",
+      "msRevision": "4b0e4965d5d68d048ec6ff9e1fdaaaaed0b7abd5",
+      "path": "inference.onnx",
+      "name": "rec.onnx",
+      "size": 76554979,
+      "sha256": "9c09abf0957f7968c7586464b7397b84ad2387a0497a351af40e9acc71b673ba"
+    },
+    {
+      "repo": "PP-OCRv6_medium_rec_onnx",
+      "revision": "50c7eacafc52fa7bcf4194e8cd08e46f8558504b",
+      "msRevision": "4b0e4965d5d68d048ec6ff9e1fdaaaaed0b7abd5",
+      "path": "inference.yml",
+      "name": "rec.yml",
+      "size": 150580,
+      "sha256": "991b700facf5b50a7de193468207d5f4255b538dde0d312ae3b7c7a9b6873129",
+      "gitBlob": "c53a96fcd315a86cb4748d2746f3d90941e1c6d8"
+    }
+  ],
+  "enhanced": [
+    {
+      "repo": "PP-DocLayoutV4_onnx",
+      "revision": "beb3488e0d7f3a3610d5dc9c2277de8fbdf40d1c",
+      "msRevision": "a6120b8844583283620b0f9b75a8b9b4c4a0e843",
+      "path": "inference.onnx",
+      "name": "layout.onnx",
+      "size": 136832715,
+      "sha256": "47e158c877ba082674a00463e01a52aa84917f3ba5a2c77731688c85eb4b6e75"
+    },
+    {
+      "repo": "PP-DocLayoutV4_onnx",
+      "revision": "beb3488e0d7f3a3610d5dc9c2277de8fbdf40d1c",
+      "msRevision": "22a15de40785ff01b40332a5576d68bfe2f0e593",
+      "path": "inference.yml",
+      "name": "layout.yml",
+      "size": 1482,
+      "sha256": "12073ce49d0f7c96fc5ad5ebda2098267913b6b4a21fe453a9085765034ee408",
+      "gitBlob": "78a2bc5a88434e63bc89dfa24610827c4d89e2fa"
+    },
+    {
+      "repo": "PaddleOCR-VL-1.8-GGUF",
+      "revision": "160d75aebaf1c56c6bd3b8b195e14d2a2b9b52a2",
+      "msRevision": "c4d04eb93b9ddd7f36bac9343710b4419affeb23",
+      "path": "PaddleOCR-VL-1.8-GGUF-mmproj.gguf",
+      "name": "mmproj.gguf",
+      "size": 881770560,
+      "sha256": "7562bdda11508e21e988791409a01b2e65a7e7dd97d8ecd5baec475ec76ab567"
+    },
+    {
+      "repo": "PaddleOCR-VL-1.8-GGUF",
+      "revision": "160d75aebaf1c56c6bd3b8b195e14d2a2b9b52a2",
+      "msRevision": "c4d04eb93b9ddd7f36bac9343710b4419affeb23",
+      "path": "PaddleOCR-VL-1.8-GGUF.gguf",
+      "name": "vl.gguf",
+      "size": 935768736,
+      "sha256": "01583c92c074f87c87b6b79f40097848fdc79c752eb312dd77dfed4af61414ac"
+    }
+  ]
+}

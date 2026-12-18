@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sodara extraction v1",
+  "description": "一个文件对应一份 JSON。JSONL 每行使用相同结构，pages 只有一页。",
+  "type": "object",
+  "required": ["schemaVersion", "name", "pages"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "name": {"type": "string"},
+    "pages": {"type": "array", "minItems": 1, "maxItems": 100, "items": {"$ref":"#/$defs/page"}}
+  },
+  "$defs": {
+    "page": {
+      "type": "object",
+      "required": ["number", "width", "height", "rotation", "method", "blocks"],
+      "properties": {
+        "number": {"type": "integer", "minimum": 1, "maximum": 100},
+        "width": {"type": "integer", "minimum": 0},
+        "height": {"type": "integer", "minimum": 0},
+        "rotation": {"enum": [0, 90, 180, 270]},
+        "method": {"type": "string"},
+        "error": {"type": "string"},
+        "blocks": {"type":"array", "items":{"$ref":"#/$defs/block"}}
+      }
+    },
+    "block": {
+      "type": "object",
+      "required": ["id", "kind", "original", "text", "polygon"],
+      "properties": {
+        "id": {"type":"string", "format":"uuid"},
+        "kind": {"type":"string"},
+        "original": {"type":"string", "description":"提取原文，包含表格的模型原始输出。"},
+        "text": {"type":"string", "description":"当前显示或经过校对的文本。"},
+        "polygon": {
+          "type":"array",
+          "description":"归一化的 x1,y1,...,x4,y4，左上角为原点。无法定位时为空数组。",
+          "items":{"type":"number", "minimum":0, "maximum":1},
+          "oneOf":[{"maxItems":0},{"minItems":8,"maxItems":8}]
+        },
+        "confidence": {"type":"number", "minimum":0, "maximum":1},
+        "grid": {"type":"array", "items":{"type":"array","items":{"type":"string"}}},
+        "latex": {"type":"string"},
+        "model": {"type":"string"}
+      }
+    }
+  }
+}

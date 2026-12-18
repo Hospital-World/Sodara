@@ -1,0 +1,7 @@
+Sodara
+
+Adapted SwiftUI components from KMnO4-zx/Toccata (Apache-2.0, commit 40d06410c4101687f32a80e399dc63c4354005f1).
+AppearanceSettings, SettingsPopoverPicker and WorkspaceSidebar were adapted for Sodara. Original project and contributors: https://github.com/KMnO4-zx/Toccata
+OCR models: PaddlePaddle / PaddleOCR, PP-OCRv6 and optional PaddleOCR-VL-1.8 + PP-DocLayoutV4, Apache-2.0. https://github.com/PaddlePaddle/PaddleOCR
+Native runtime: Microsoft ONNX Runtime 1.32.0, MIT. https://github.com/microsoft/onnxruntime
+Multimodal inference: llama.cpp v1.2.0, MIT. https://github.com/ggml-org/llama.cpp
